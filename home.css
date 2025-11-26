@@ -1,0 +1,20 @@
+/* Style the Home section */
+.home {
+  padding: 2rem;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  max-width: 700px;
+  margin: 2rem auto;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Style the paragraph */
+.home p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  color: #333;
+  background: #eef6ff;
+  border-left: 4px solid #004080;
+  padding: 1rem;
+  border-radius: 4px;
+}
